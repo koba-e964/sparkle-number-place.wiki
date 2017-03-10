@@ -1,3 +1,7 @@
+Now available on [https://sparkle-sudoku-solver.herokuapp.com/](https://sparkle-sudoku-solver.herokuapp.com/).
+
+
+
 Note on deployment
 ```
 $ heroku container:push 
